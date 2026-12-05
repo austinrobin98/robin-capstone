@@ -1,0 +1,651 @@
+/* AI Assistance: ChatGPT was used for color palette inspiration,
+   typography planning, CSS concept explanations, and troubleshooting.
+   I wrote, tested, and implemented the CSS. */
+/* Global Styles */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #101827;
+    color: #f3f7fc;
+    cursor: auto;
+}
+
+body.custom-cursor-active {
+    cursor: none;
+}
+
+body.custom-cursor-active nav a,
+body.custom-cursor-active .button,
+body.custom-cursor-active .menu-toggle {
+    cursor: none;
+}
+
+
+/* Header and Navigation */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #203a60;
+}
+
+.menu-toggle {
+    display: none;
+    background-color: transparent;
+    color: #f3f7fc;
+    border: 0;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.menu-toggle:focus-visible {
+    outline: 2px solid #22b8cf;
+    outline-offset: 4px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #f3f7fc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+header span {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+nav a:hover {
+    color: #22b8cf;
+}
+
+/* AI Assistance: ChatGPT provided guidance on active navigation styling. */
+nav a.active {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+nav a:focus-visible {
+    outline: 2px solid #22b8cf;
+    outline-offset: 4px;
+}
+
+
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* AI Disclosure: Homepage hero background artwork was
+   generated using ChatGPT (OpenAI). */
+/* Homepage Hero Section */
+.home-page {
+    background-image: linear-gradient(to right, rgba(16, 24, 39, 0.8), rgba(16, 24, 39, 0)), url('../images/hero-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.hero {
+    min-height: 500px;
+    color: #f3f7fc;
+    padding: 60px;
+}
+
+
+.hero p {
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* Call-to-Action Button */
+.button {
+    background-color: #22b8cf;
+    color: #101827;
+    padding: 12px 24px;
+    display: inline-block;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.button:hover {
+    box-shadow: 0 0 15px #22b8cf;
+}
+
+/* Featured Giveaways Categories */
+.featured-giveaways {
+    padding: 60px 40px;
+}
+
+.giveaway-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.giveaway-card {
+    background-color: #203a60;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #22b8cf;
+    transition: transform 0.3s ease;
+}
+
+.giveaway-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Footer Styles*/
+footer {
+    background-color: #203a60;
+    color: #f3f7fc;
+    padding: 20px 40px;
+    text-align: center;
+}
+
+/* AI Disclosure: Background artwork "Mystic Moonlit Pokémon Valley" was generated using ChatGPT (OpenAI) for the About page hero section. */
+/* About Page Hero Section */
+.about-page {
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.40), rgba(0, 0, 0, 0.55)), url('../images/mystic-moonlit-pokemon-valley.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.about-hero {
+   min-height: 500px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   padding: 40px 20px;
+
+}
+
+.about-hero p {
+   max-width: 700px;
+   line-height: 1.6;
+}
+
+/* AI Assistance: ChatGPT provided CSS guidance and troubleshooting.
+   I independently wrote, implemented, and tested the styles below. */
+/* About Page Story Section */
+.about-story,
+.about-mission,
+.about-community,
+.about-offerings {
+    padding: 60px 40px;
+}
+
+.about-story p, 
+.about-mission p, 
+.about-community p, 
+.about-offerings p {
+    max-width: 800px;
+    line-height: 1.6;
+    margin-inline: auto;
+}
+
+.about-story h2, 
+.about-mission h2, 
+.about-community h2, 
+.about-offerings h2 {
+    color: #22b8cf;
+    max-width: 800px;
+    margin-inline: auto;
+}
+
+.about-mission,
+.about-offerings {
+    background-color: rgba(32, 58, 96, 0.65);
+}
+
+/* AI Assistance: ChatGPT provided CSS guidance, code examples,
+   and troubleshooting for the custom Poké Ball cursor,
+   glowing effects, sparkle animations, and hover states.
+   I implemented and tested the styles. */
+/* Custom Poké Ball Cursor */
+#pokeball-cursor {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: linear-gradient(180deg, #e53935 50%, #ffffff 50%);
+    border: 2px solid #111111;
+    position: fixed;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 9999;
+}
+
+#pokeball-cursor::before {
+    content: "";
+    position: absolute;
+    height: 3px;
+    width: 100%;
+    background-color: #111111;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+#pokeball-cursor::after {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    border: 2px solid #111111;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Custom Cursor Glow */
+#cursor-glow {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(#22b8cf 0%, #a855f7 50%, transparent 100%);
+    opacity: .5;
+    z-index: 9998;
+}
+
+.cursor-sparkle {
+    width: 12px;
+    height: 12px;
+    position: fixed;
+    pointer-events: none;
+    clip-path: polygon(50% 0%, 65% 35%, 100% 50%, 65% 65%, 50% 100%, 35% 65%, 0% 50%, 35% 35%);
+    background-color: #22b8cf;
+    z-index: 9997;
+    opacity: 1;
+    animation: sparkle-fade 0.9s ease-out forwards;
+}
+
+@keyframes sparkle-fade {
+    from {
+        opacity: 1;
+        scale: 1;
+    }
+    to {
+        opacity: 0;
+        scale: 0;
+    }
+}
+
+#pokeball-cursor.active {
+    scale: 1.25;
+}
+
+#cursor-glow.active {
+    opacity: 0.85;
+}
+
+/* Gallery Page Hero Section */
+.gallery-hero {
+    background-color: transparent;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.gallery-section {
+    padding: 60px 40px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.gallery-card {
+    background-color: rgba(32, 58, 96, 0.85);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #22b8cf;
+    transition: transform 0.3s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-image {
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.gallery-card h3 {
+    margin-top: 15px;
+    color: #22b8cf;
+    font-size: 20px;
+}
+
+.gallery-card p {
+    color: #f3f7fc;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* AI Assistance: ChatGPT generated the Pokémon museum
+   background artwork and provided CSS property guidance.
+   I independently wrote and implemented the CSS below. */
+/* Background Gallery Image */
+.gallery-page {
+    background-image: linear-gradient(to bottom, rgba(16, 24, 39, 0.40), rgba(16, 24, 39, 0.55)), url('../images/gallery-background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* AI Disclosure: Media page hero background artwork featuring
+   Kricketune was generated using Google Gemini.
+   I independently wrote and implemented the CSS below. */
+/* Media Page Hero Section */
+.media-page {
+    background-image: linear-gradient(to bottom, rgba(16, 24, 39, 0.40), rgba(16, 24, 39, 0.55)), url('../images/media-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.media-section {
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+}
+
+.media-section p {
+    max-width: 650px;
+    line-height: 1.6;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.featured-media {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.featured-video {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 30px auto;
+    border-radius: 12px;
+}
+
+.featured-media h2 {
+    color: #22b8cf;
+}
+
+.featured-media p {
+    max-width: 700px;
+    line-height: 1.6;
+    margin-inline: auto;
+}
+
+.trade-highlights {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.trade-highlights h2 {
+    color: #22b8cf;
+}
+
+.trade-highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.trade-highlight-card {
+    background-color: #203a60;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #22b8cf;
+}
+
+.trade-highlight-video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.trade-highlight-card h3 {
+    color: #22b8cf;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.trade-highlight-card p {
+    color: #f3f7fc;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.featured-media details,
+.trade-highlight-card details {
+    margin-top: 15px;
+    text-align: left;
+}
+
+.featured-media details summary,
+.trade-highlight-card details summary {
+    color: #22b8cf;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.featured-media details summary:focus-visible,
+.trade-highlight-card details summary:focus-visible {
+    outline: 2px solid #22b8cf;
+    outline-offset: 4px;
+}
+
+.featured-media details p,
+.trade-highlight-card details p {
+    line-height: 1.6;
+    margin-top: 12px;
+}
+
+/* Contact Page Styles
+AI Assistance: ChatGPT provided visual design inspiration and troubleshooting.
+I wrote the content and implemented the HTML. */
+
+.contact-hero {
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form button:focus {
+    outline: 2px solid #22b8cf;
+    outline-offset: 2px;
+}
+
+.contact-page {
+    background-image: url('../images/contact-hero.jpg'); /* Background image was created with AI assistance, Gemini */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.contact-hero p {
+    max-width: 650px;
+    line-height: 1.6;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+    text-align: center;
+}
+
+.contact-form {
+    background-color: rgba(32, 58, 96, 0.65);
+    max-width: 800px;
+    margin: 40px auto;
+    border-radius: 12px;
+    border: 1px solid #22b8cf;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.contact-form h2 {
+    color: #22b8cf;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.contact-form label {
+    color: #f3f7fc;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    max-width: 600px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #22b8cf;
+    background-color: #203a60;
+    color: #f3f7fc;
+}
+
+.contact-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.contact-form button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: #22b8cf;
+    color: #101827;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #1a9bb8;
+}
+
+/* Responsive Design- Tablets and Mobile Devices */
+@media (max-width: 768px) {
+    .giveaway-grid, 
+    .gallery-grid,
+    .trade-highlights-grid {
+        grid-template-columns: 1fr;
+    }
+    header {
+        flex-direction: row;
+        padding: 20px;
+        flex-wrap: wrap;
+        column-gap: 12px;
+    }
+    .hero {
+        background-position: 85% center;
+    }
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav.is-open {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .featured-media,
+    .trade-highlights {
+        padding: 40px 20px;
+    }
+
+    .home-page,
+    .about-page,
+    .gallery-page,
+    .media-page,
+    .contact-page {
+        background-attachment: fixed;
+        background-size: cover;
+        background-position: center;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 480px) {
+    header {
+        padding: 20px 10px;
+    }
+    .hero {
+        background-position: 90% center;
+        padding: 40px 20px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+    .giveaway-card:hover, .gallery-card:hover {
+        transform: none;
+    }
+    #pokeball-cursor, #cursor-glow, .cursor-sparkle {
+        display: none;
+    }
+    body,nav a, .button {
+        cursor: auto;
+    }
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barry's Giveaways | Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="gallery-page">
+    <header>
+        <span>Barry's Giveaways</span>
+        <button type="button" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">☰
+        </button>
+        <nav id="primary-navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html" class="active" aria-current="page">Gallery</a>
+            <a href="media.html">Media</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+<main>
+    <section class="gallery-hero" >
+        <h1>The Pokémon Gallery</h1>
+        <p>
+            Explore our collection of rare and exciting Pokémon giveaways.
+        </p>
+    </section>
+<!-- AI Assistance: ChatGPT provided visual design inspiration,
+HTML concept explanations, and minor grammatical feedback.
+Gemini generated the four featured giveaway artworks using
+prompts developed with ChatGPT.
+I independently wrote the HTML code and Pokémon descriptions,
+and implemented and tested the Gallery page. -->
+    <section class="gallery-section">
+        <h2>Featured Pokémon</h2>
+        <div class="gallery-grid">
+            <article class="gallery-card">
+                <img class="gallery-image" src="images/mimikyu.jpg" alt="Shiny Mimikyu surrounded by ghostly flames and eerie shadows in a moonlit graveyard.">
+                <h3>Mimikyu</h3>
+                <p>
+                    Mimikyu is a Ghost/Fairy-type Pokémon that disguises itself as Pikachu to make friends and avoid loneliness.
+                </p>
+            </article>
+
+            <article class="gallery-card">
+                <img class="gallery-image" src="images/feebas-line.jpg" alt="Shiny Feebas swimming gracefully in a sparkling river, with its evolved form Milotic emerging from the water.">
+                <h3>Feebas &amp; Milotic</h3>
+                <p>
+                    Milotic is a Water-type Pokémon that evolves from Feebas and is known for its elegant appearance and graceful swimming.
+                </p>
+            </article>
+
+            <article class="gallery-card">
+                <img class="gallery-image" src="images/fiery-torchic.jpg" alt="Shiny Torchic and its evolutions standing before an erupting volcano.">
+                <h3>Torchic &amp; its Evolutions</h3>
+                <p>
+                    Torchic is a Fire-type Pokémon that evolves into Combusken and then Blaziken. It is known for its fiery spirit and strong battle capabilities.
+                </p>
+            </article>
+
+            <article class="gallery-card">
+                <img class="gallery-image" src="images/icy-dragons.jpg" alt="Shiny Frigibax and its evolutions standing on a snow-covered mountain during a blizzard.">
+                <h3>Frigibax &amp; its Evolutions</h3>
+                <p>
+                    Frigibax is a Dragon/Ice-type Pokémon that evolves into Arctibax and then Baxcalibur. It is known for its icy powers and resilience in cold environments.
+                </p>
+            </article>
+
+            <article class="gallery-card">
+                <img class="gallery-image" src="images/pokemon-trade-animation.jpg" alt="Pokémon trading with each other in a vibrant, animated scene.">
+                <h3>Pokémon Trading</h3>
+                <p>
+                    Experience the thrill of Pokémon trading with each other in a vibrant, animated scene.
+                </p>
+            </article>
+
+            <article class="gallery-card">
+                <!-- Original gameplay screenshot captured by me.
+                ChatGPT was used to remove the Trainer ID for privacy
+                and enhance the image. -->
+                <img class="gallery-image" src="images/shiny-toxtricity.png" alt="Showcases the shiny variant of Toxtricity with pink and cyan fur in the in-game environment.">
+                <h3>Shiny Toxtricity</h3>
+                <p>
+                    Shiny Toxtricity is an Electric/Poison-type Pokémon known for its electrifying appearance and poisonous attacks.
+                </p>
+            </article>
+        </div>
+    </section>
+</main>
+<footer>
+    &copy; 2026 Barry's Giveaways. An unofficial Pokémon fan community. Not affiliated with or endorsed by Nintendo, Game Freak, or The Pokémon Company.
+</footer>
+<!-- AI Assistance: ChatGPT provided JavaScript guidance,
+code examples, and troubleshooting for the custom
+Poké Ball cursor and its interactive effects.
+I wrote and implemented the HTML. -->
+<div id="cursor-glow" aria-hidden="true"></div>
+<div id="pokeball-cursor" aria-hidden="true"></div>
+<script src="js/cursor.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>

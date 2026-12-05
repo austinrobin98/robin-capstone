@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barry's Giveaways | Media</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="media-page">
+    <header>
+        <span>Barry's Giveaways</span>
+        <button type="button" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">☰
+        </button>
+        <nav id="primary-navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="media.html" class="active" aria-current="page">Media</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>  
+<main>
+    <section class="media-section">
+        <h1>Experience the Adventure</h1>
+        <p>
+            Watch exciting Pokémon trades unfold, discover unforgettable moments, and share in the adventure with our community.
+        </p>
+    </section>
+
+    <section class="featured-media">
+        <h2>Featured Mythical Trade</h2>
+        <p>
+            Witness a rare mythical Pokémon trade that captivates the community and highlights the thrill of the adventure.
+        </p>
+        <video controls class="featured-video">
+            <source src="media/Barrys_Giveaways_Zeraora_Mythical_Epic.mp4" type="video/mp4">
+        </video>
+        <details>
+            <summary>Video Description and Transcript</summary>
+            <p>
+                A Pokémon trade animation featuring Zeraora, with dramatic orchestral music and cinematic visuals. No dialogue is included.
+            </p>
+        </details>
+    </section>
+
+    <section class="trade-highlights">
+        <h2>Trade Highlights</h2>
+        <p>
+            Explore the most memorable trades from our community, showcasing the excitement and camaraderie of our Pokémon adventures.
+        </p>
+        <div class="trade-highlights-grid">
+            <article class="trade-highlight-card">
+                <h3>Legendary Encounter</h3>
+                <video controls class="trade-highlight-video">
+                    <source src="media/Barrys_Giveaways_Zygarde_Legendary_Cinematic.mp4" type="video/mp4">
+                </video>
+                <p>
+                    A legendary encounter with Zygarde, showcasing the power and majesty of this Legendary Pokémon.
+                </p>
+                <details>
+                    <summary>Video Description and Transcript</summary>
+                    <p>
+                        A cinematic trade animation featuring Zygarde, with dramatic orchestral music and vibrant visuals. No dialogue is included.
+                    </p>
+                </details>
+            </article>
+
+            <article class="trade-highlight-card">
+                <h3>Everyday Encounter</h3>
+                <video controls class="trade-highlight-video">
+                    <source src="media/Barrys_Giveaways_Trade_3_Adventure.mp4" type="video/mp4">
+                </video>
+                <p>
+                    A memorable everyday trade that captures the thrill and excitement of our Pokémon adventures.
+                </p>
+                <details>
+                    <summary>Video Description and Transcript</summary>
+                    <p>
+                        A cinematic trade animation featuring a Zangoose, with upbeat instrumental music and vibrant visuals. No dialogue is included.
+                    </p>
+                </details>
+            </article>
+
+            <article class="trade-highlight-card">
+                <h3>Joyful Encounter</h3>
+                <video controls class="trade-highlight-video">
+                    <source src="media/Barrys_Giveaways_Trade_4_Playful_Adventure.mp4" type="video/mp4">
+                </video>
+                <p>
+                    A fun trade that captures the playful spirit and excitement of our Pokémon adventures.
+                </p>
+                <details>
+                    <summary>Video Description and Transcript</summary>
+                    <p>
+                        A cinematic trade animation featuring a Seviper, with upbeat instrumental music and vibrant visuals. No dialogue is included.
+                    </p>
+                </details>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    &copy; 2026 Barry's Giveaways. An unofficial Pokémon fan community. Not affiliated with or endorsed by Nintendo, Game Freak, or The Pokémon Company.
+</footer>
+<!-- AI Assistance: ChatGPT provided JavaScript guidance,
+code examples, and troubleshooting for the custom
+Poké Ball cursor and its interactive effects.
+I wrote and implemented the HTML. -->
+<div id="cursor-glow" aria-hidden="true"></div>
+<div id="pokeball-cursor" aria-hidden="true"></div>
+<script src="js/cursor.js"></script>
+<script src="js/menu.js"></script></body>
+</html>

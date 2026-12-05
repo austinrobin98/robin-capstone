@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barry's Giveaways | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .hero h1 {
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+        }
+    </style>
+</head>
+<body class="home-page">
+    <header>
+        <span>Barry's Giveaways</span>
+        <button type="button" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">☰
+        </button>
+        <nav id="primary-navigation">
+            <a href="index.html" class="active" aria-current="page">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="media.html">Media</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+<main>
+    <!-- AI Assistance: ChatGPT was used for visual design inspiration,
+    including the cinematic hero artwork and Midnight Dex aesthetic.
+    The HTML was written and implemented by me. -->
+    <section class="hero">
+        <!-- AI Assistance: ChatGPT provided guidance on implementing
+        internal and inline CSS to meet the Capstone requirements. -->
+        <h1 style="font-weight: 700;">Discoveries and Adventures Await You</h1>
+        <p>
+            Join an exciting community for all the latest Pokémon-themed giveaways, events, and more!
+        </p>
+        <a href="gallery.html" class="button">Discover the Gallery</a>
+        <!-- AI Assistance: ChatGPT provided guidance on secure external links. -->
+        <a href="https://www.facebook.com/share/g/1CVUqDe85r/?mibextid=wwXIfr" 
+           class="button" target="_blank" rel="noopener noreferrer">Join on Facebook</a>  
+    </section>
+
+    <!-- AI Assistance: ChatGPT and Gemini were used for visual inspiration
+    and the creation of the featured Pokemon artwork.
+    I wrote and implemented the HTML content and structure. -->
+    <section class="featured-giveaways">
+        <h2>Featured Giveaway Categories</h2>
+        <div class="giveaway-grid">
+            <article class="giveaway-card">
+                <img class="card-image" src="images/shiny-umbreon.png" alt="Shiny Umbreon standing in a moonlit forest surrounded by purple blossoms">
+                <h3>Shiny Pokémon</h3>
+                <p>
+                    Collect rare Shiny Pokémon and complete your collection.
+                </p>
+            </article>
+
+            <article class="giveaway-card">
+                <img class="card-image" src="images/shiny-metagross.jpg" alt="Shiny Metagross standing on a rocky battlefield beneath a glowing full moon">
+                <h3>Battle-Ready Pokémon</h3>
+                <p>
+                    Team up with battle-ready Pokémon and dominate every encounter.
+                    Make them shiny and stand out in every battle.
+                </p>
+            </article>
+
+            <article class="giveaway-card">
+                <img class="card-image" src="images/shiny-hisuian-zoroark.png" alt="Shiny Hisuian Zoroark surrounded by purple ghostly wisps in a moonlit forest">
+                <h3>Customized Pokémon</h3>
+                <p>
+                    Customize your Pokémon and create unique combinations.
+                    Give them unique abilities and movesets.
+                </p>
+            </article>
+        </div>
+    </section>
+</main>
+<footer>
+    &copy; 2026 Barry's Giveaways. An unofficial Pokémon fan community. Not affiliated with or endorsed by Nintendo, Game Freak, or The Pokémon Company.
+</footer>
+<!-- AI Assistance: ChatGPT provided JavaScript guidance,
+code examples, and troubleshooting for the custom
+Poké Ball cursor and its interactive effects.
+I wrote and implemented the HTML. -->
+<div id="cursor-glow" aria-hidden="true"></div>
+<div id="pokeball-cursor" aria-hidden="true"></div>
+<script src="js/cursor.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
