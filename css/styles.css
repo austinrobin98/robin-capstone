@@ -607,15 +607,16 @@ I wrote the content and implemented the HTML. */
     .trade-highlights {
         padding: 40px 20px;
     }
-
+/* AI Assistance: ChatGPT provided guidance on mobile Safari background compatibility. */
     .home-page,
     .about-page,
     .gallery-page,
     .media-page,
     .contact-page {
-        background-attachment: fixed;
-        background-size: cover;
-        background-position: center;
+        background-attachment: scroll;
+        background-size: 100% auto;
+        background-position: center top;
+        background-repeat: no-repeat;
     }
 }
 
@@ -647,5 +648,15 @@ I wrote the content and implemented the HTML. */
     }
     body,nav a, .button {
         cursor: auto;
+    }
+}
+
+/* AI Assistance: ChatGPT provided guidance on
+   disabling the custom cursor on touchscreens. */
+@media (hover: none) and (pointer: coarse) {
+    #pokeball-cursor,
+    #cursor-glow,
+    .cursor-sparkle {
+        display: none;
     }
 }
