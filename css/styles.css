@@ -607,17 +607,33 @@ I wrote the content and implemented the HTML. */
     .trade-highlights {
         padding: 40px 20px;
     }
-/* AI Assistance: ChatGPT provided guidance on responsive background styling and mobile compatibility. */
-    .home-page,
-    .about-page,
-    .gallery-page,
-    .media-page,
-    .contact-page {
-        background-attachment: scroll;
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-    }
+/* AI Assistance: ChatGPT provided guidance on
+   responsive background styling and mobile compatibility. */
+.home-page,
+.about-page,
+.gallery-page,
+.media-page,
+.contact-page {
+    background-attachment: scroll;
+    background-size: 0 0;
+    isolation: isolate;
+}
+
+.home-page::before,
+.about-page::before,
+.gallery-page::before,
+.media-page::before,
+.contact-page::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: inherit;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+    pointer-events: none;
+}
 }
 
 /* Small Mobile Devices */
