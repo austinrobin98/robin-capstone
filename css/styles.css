@@ -607,15 +607,15 @@ I wrote the content and implemented the HTML. */
     .trade-highlights {
         padding: 40px 20px;
     }
-/* AI Assistance: ChatGPT provided guidance on mobile Safari background compatibility. */
+/* AI Assistance: ChatGPT provided guidance on responsive background styling and mobile compatibility. */
     .home-page,
     .about-page,
     .gallery-page,
     .media-page,
     .contact-page {
         background-attachment: scroll;
-        background-size: 100% auto;
-        background-position: center top;
+        background-size: cover;
+        background-position: center;
         background-repeat: no-repeat;
     }
 }
